@@ -18,6 +18,7 @@
   - [Switch 2 重编译 Nintendo Switch 2 Recompilations](#switch-2-重编译-nintendo-switch-2-recompilations)
   - [初代 Xbox 重编译 Original Xbox Recompilations](#初代-xbox-重编译-original-xbox-recompilations)
   - [Xbox 360 重编译 Xbox 360 Recompilations](#xbox-360-重编译-xbox-360-recompilations)
+  - [PlayStation 重编译 PlayStation Recompilations](#playstation-重编译-playstation-recompilations)
   - [其他平台重编译 Other Recompilations](#其他平台重编译-other-recompilations)
 - [源码还原与原生移植 Decompilation and Native Ports](#源码还原与原生移植-decompilation-and-native-ports)
 - [开发工具 Porting Tools](#开发工具-porting-tools)
@@ -28,6 +29,7 @@
 
 ### Nintendo Switch
 
+- [FE3H Recomp](https://github.com/frankjniu/fe3h-recomp) — 用 Claude 编写《火焰之纹章：风花雪月》专用的移植代码，作者已在 Windows 上验证前期战斗、修道院和资料片开场。
 - [Savage Wind Recomp](https://github.com/Revivedx/SavageWindRecomp) — 将 Switch 版《塞尔达传说：旷野之息》静态重编译到 Windows 和 Linux，主要代码由 Claude Code 编写，移植仍在开发中。
 - [TotK Recomp](https://github.com/valentderah/totk-pc-recomp) — 用 Claude Code 辅助将《塞尔达传说：王国之泪》移植到 Windows 和 Linux，上游报告游戏已可玩，仍有画面错误和崩溃。
 - [LAS Recomp](https://github.com/peiikai/LASRecomp) — 将 Switch 版《塞尔达传说：织梦岛》静态重编译到 Windows、macOS 和 Linux，作者用 Claude Code 完成了大部分逆向分析、移植代码和工具开发。
@@ -52,6 +54,8 @@
 
 ### 初代 Xbox Original Xbox
 
+- [Otogi XUnchain](https://github.com/Guuzzeji/otogi-xunchain) — 用 Claude Code 辅助将 FromSoftware 的《御伽：百鬼讨伐绘卷》重编译到 Windows，原生 Linux 版仍在测试。
+- [Orta Recompiled](https://github.com/almost-drowned-rat/Orta-Recompiled) — 借助 Claude Code 将 Xbox 欧洲版《铁甲飞龙 Orta》移植到 Windows 和 Linux，作者已验证从第一章到片尾的流程。
 - [Blood Wake Recomp](https://github.com/minimalice92/bloodwake-recomp) — 将初代 Xbox《Blood Wake》重编译到 Windows，作者用 Claude 辅助分析文件格式、验证原版行为，并开发超宽屏等重制功能。
 - [Unchained](https://github.com/devall96/Unchained) — 用 Claude Code 为初代 Xbox《Whiplash》开发 Windows 和 Linux 原生移植，作者已在两个平台测试开场关卡。
 - [Redline Recompiled](https://github.com/DivxPlays/redline-recompiled) — 用 Claude 辅助重编译 2005 年初代《极限竞速》，目前为可通关的 Alpha 版，仍可能卡顿或崩溃。
@@ -83,6 +87,9 @@
 
 ### 其他平台 Other Platforms
 
+- [P.T. for PC](https://github.com/LoreanXavier/pt-pc) — 根据 PS4《P.T.》的行为用 C++ 重写游戏逻辑，从玩家的原版数据读取场景和素材，作者用 AI 工具辅助开发与调试。
+- [God of War: Ascension PC](https://github.com/otavix010/gow-ascension-pc) — 用 Claude 辅助编写和测试 PS3《战神：升天》的移植代码，作者已在 Windows 上打通战役，Linux 版仍在测试。
+- [Yu-Gi-Oh! Forbidden Memories Recompiled](https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled) — 通过人工和 AI 将 PS1《游戏王：被封印的记忆》还原为可逐字节匹配原版的源码，再移植到 Windows 和 Linux。
 - [OpenSOW](https://github.com/lukassolvar/opensow) — 用 Rust 重写即时战略游戏《State of War》，由 AI 编码代理逐个移植例程，并与原版可执行文件的运行结果比对。
 - [Project Helghast](https://github.com/undecuple/project-helghast) — 借助 AI 编码代理将 PS3《杀戮地带 3》静态重编译到 PC，由维护者审查并合入改动，目前部分内容可玩。
 - [Project Pyrrhus](https://github.com/undecuple/project-pyrrhus) — 借助 AI 编码代理将 PS3《杀戮地带 2》静态重编译到 Windows x64，目前部分内容可玩。
@@ -95,6 +102,10 @@
 
 PS4 和 x86-64 PC 使用同一套 CPU 指令集。这些项目针对具体游戏实现 PS4 系统接口，让原版游戏逻辑在兼容的 CPU 上直接执行，并将图形指令转交给桌面图形 API。
 
+- [The Last of Us Remastered PC](https://github.com/ravencaio/tlou-remastered-pc) — 通过专用运行时和 Vulkan 渲染器运行 PS4《最后生还者 重制版》，已有玩家报告通关，过程中遇到过崩溃。
+- [Killzone Shadow Fall for PC](https://github.com/lesca-191204/killzone-shadowfall-pc) — 让 PS4《杀戮地带：暗影坠落》在 Windows 上直接运行，作者报告已在公开测试版中打通战役。
+- [Lost Paradise Native](https://github.com/Fwha/Lost-Paradise) — 在 Linux 和 Windows 上加载 PS4《北斗如龙》的原始 x86-64 程序，支持多档渲染分辨率。
+- [Alienation PC](https://github.com/saulob/alienation-pc) — 用专用运行时移植 PS4《异化》，作者借助 AI 分析和调试代码，已实测双人在线合作，三至四人模式主要通过自动化验证。
 - [SpartanPort](https://github.com/FelipePrado0/SpartanPort) — 将 PS4《战神 III 重制版》带到 Windows，使用 Vulkan 渲染，另提供实验性 Linux 版本。
 - [bbport](https://github.com/deadinside28/bloodborne_pc) — 让 PS4《血源诅咒》的 x86-64 程序在 Linux 和 Windows 上直接运行，上游将当前状态标为实验性可玩。
 - [Bloodborne for Windows](https://github.com/Supermedo/bloodborne_pc) — 基于 bbport 的《血源诅咒》Windows 分支，支持导入 PS4 和 shadPS4 存档。
@@ -107,7 +118,6 @@ PS4 和 x86-64 PC 使用同一套 CPU 指令集。这些项目针对具体游戏
 
 - [Shadow of the Colossus PC](https://github.com/AjncSystem/ShadowOfTheColossus-PC) — 在 PC 上运行 PS4 重制版《旺达与巨像》，上游报告已验证从开场到结局的流程。
 - [Until Dawn PC](https://github.com/SuperCatElvis/UntilDawn_PC) — 针对 2015 年 PS4 原版《直到黎明》的 Windows 移植，较早版本已通关，当前版本仍有图形和性能问题。
-- [P.T. for PC](https://github.com/LoreanXavier/pt-pc) — 将 2014 年的 PS4 试玩作品《P.T.》移植到桌面平台，作者用 AI 编码工具辅助开发和调试。
 - [The Order: 1886 PC Port](https://github.com/mateussmeneses/theorder1886-port) — 面向 Windows 的《教团：1886》早期移植，序章之后的流程和音频仍待验证。
 - [Knack PC](https://github.com/AbdelmoumenDeghbouche/knack_pc) — 在 Windows 和 Linux 上运行《Knack》的 PS4 代码，早期版本已验证前几个章节。
 - [WipEout Omega Collection PC](https://github.com/AbdelmoumenDeghbouche/wipeout_pc) — 让《反重力赛车 欧米伽合集》在 Windows 上运行，已验证 HD 和 2048 的菜单及比赛。
@@ -127,6 +137,7 @@ PS4 和 x86-64 PC 使用同一套 CPU 指令集。这些项目针对具体游戏
 
 ### Switch 重编译 Nintendo Switch Recompilations
 
+- [NX](https://github.com/drakolordx7/nxrecomp) — 将 Switch《密特罗德 究极 复刻版》重编译到 Windows 和 Linux，同仓库的《塞尔达无双 灾厄启示录》已验证到首场战斗。
 - [MHGU Recomp](https://github.com/morerokk/MHGURecomp) — 将 Switch《怪物猎人 GU》的 32 位 ARM 代码翻译为 C，上游报告单人与多人模式均可玩。
 - [Astral Chain Recomp](https://github.com/captainj-sparrow/astral-chain-pc-recomp) — 将 Switch《异界锁链》移植到 Windows，上游报告已验证从标题画面到制作人员名单的流程。
 - [B2recomp](https://github.com/K0NL/B2recomp) — 将 Switch 版《猎天使魔女 2》的 AArch64 代码转为 C 并使用 Vulkan 绘图，目前已验证序章和开场战斗。
@@ -144,6 +155,7 @@ PS4 和 x86-64 PC 使用同一套 CPU 指令集。这些项目针对具体游戏
 
 ### 初代 Xbox 重编译 Original Xbox Recompilations
 
+- [Crimson Skies Recomp](https://github.com/saironbusatto/CrimsonSkiesRecomp) — 将初代 Xbox 飞行射击游戏《Crimson Skies: High Road to Revenge》静态重编译到现代 PC。
 - [Takedawn](https://github.com/xenophobentx/takedawn) — 将初代 Xbox《Burnout 3: Takedown》移植到 PC，可在本机用 AI 将菜单背景和车辆图片放大四倍。
 - [Ninja Gaiden Black Recomp](https://github.com/gamboozino/ngbrecomp) — 将 2005 年 Xbox 版《忍者龙剑传 黑》重编译到 Linux 和 Windows，以 Vulkan 接管原版 Direct3D 调用。
 - [Jet Set Radio Future Unleashed](https://github.com/JuMatt/JetSetRadioFuture-Unleashed) — 将初代 Xbox《Jet Set Radio Future》的游戏代码翻译为 C，编译到 macOS、Windows 和 Linux 等平台。
@@ -159,6 +171,8 @@ PS4 和 x86-64 PC 使用同一套 CPU 指令集。这些项目针对具体游戏
 
 ### Xbox 360 重编译 Xbox 360 Recompilations
 
+- [Asura’s Wrath Recompiled](https://github.com/PauloUbirajara/asuras-wrath-recomp) — 将《阿修罗之怒》的 Xbox 360 PowerPC 代码翻译为 C++，在 PC 上使用项目自带的 Vulkan 渲染器。
+- [Beautiful Katamari Recompilation](https://github.com/elfhuo-Github/beautiful-katamari-recomp) — 将 Xbox 360《美丽的块魂》重编译为 x86-64 程序，Vulkan 渲染器已可绘制场景，移植仍在开发中。
 - [Unleashed Recompiled](https://github.com/hedge-dev/UnleashedRecomp) — 将 Xbox 360《Sonic Unleashed》移植到 Windows 和 Linux，支持超宽屏和高帧率。
 - [Marathon Recompiled](https://github.com/sonicnext-dev/MarathonRecomp) — 将 Xbox 360《Sonic the Hedgehog》（2006）移植到 Windows、Linux 和 macOS。
 - [Lost Odyssey Recomp](https://github.com/freefrank/LostOdysseyRecomp) — 面向 Xbox 360《失落的奥德赛》的实验性原生 PC 移植。
@@ -190,9 +204,31 @@ PS4 和 x86-64 PC 使用同一套 CPU 指令集。这些项目针对具体游戏
 - [WWE ’12 PC](https://github.com/iMrBurn/wwe12-pc) — 通过 ReXGlue 将《WWE ’12》移植到 Windows，渲染器将原版 Xenos 图形命令转交给桌面图形 API。
 - [Midnight Club: Los Angeles Recomp](https://github.com/holdmysocks/mcla-recomp) — 面向 Xbox 360《午夜俱乐部：洛杉矶》的 PC 重编译项目，Windows 的 Vulkan 路径已验证到标题画面。
 
+### PlayStation 重编译 PlayStation Recompilations
+
+- [CTR Static Recomp](https://github.com/LorenzoAlfaro/CTRStaticRecomp) — 将 PS1 原版《古惑狼赛车》的 MIPS 代码翻译为 C 并在 Windows 上运行，过场视频和多人手柄仍未实现。
+- [Mega Man X4 Recompiled](https://github.com/mstan/MegaManX4Recomp) — 将 PS1《洛克人 X4》带到 Windows 和 Linux，公开测试版加入了双人合作。
+- [deception2-recomp](https://github.com/dannyowelch/deception2-recomp) — 面向 PS1《影牢：刻命馆 真章》的早期重编译项目，目前能识别美版光盘，尚不能启动游戏。
+- [Killzone Recomp](https://github.com/drakolordx7/KillzoneRecomp) — 以 2004 年 PS2 初代《杀戮地带》为基础，用 PS2Recomp 将游戏代码翻译为 C++ 并编译为 Windows 程序。
+- [Demon’s Souls Recomp](https://github.com/timboat/demons-souls-recomp) — 将 PS3 原版《恶魔之魂》的 PPU 和 SPU 代码重编译为 C/C++，上游报告游戏可完整游玩，各地区版本的测试范围有所不同。
+- [Drakengard 3 Recompiled](https://github.com/soyjxck/dod3-recomp) — 将 PS3《龙背上的骑兵 3》带到 Windows、macOS 和 Linux，Linux 的 Vulkan 后端仍属实验性，已在 Steam Deck 上验证第一章战斗。
+- [Tools of Destruction Recompiled](https://github.com/Re-TeRo17/ratchet-tod-recomp) — 将 PS3《瑞奇与叮当：毁灭工具》静态重编译到 Windows，作者已验证跨星球的完整剧情流程。
+- [Resistance: Fall of Man Recomp](https://github.com/miroslavdanutalexandru-alt/Resistance-Fall-of-Man-Recomp) — 将 PS3 初代《抵抗：灭绝人类》的 PowerPC 和 SPU 代码重编译为 Windows 程序，使用 Direct3D 12 绘图。
+- [inFAMOUS 2 PC](https://github.com/SamiEnazi/infamous2-port) — 面向 PS3《恶名昭彰 2》的原生 PC 移植，提供高分辨率渲染和手柄适配。
+- [God of War II HD Recomp](https://github.com/andrebrumdev/gow2-recomp) — 将 PS3《战神 II HD》重编译到 Apple 芯片 Mac，以 Metal 渲染，已能操作奎托斯迎战罗德岛巨像。
+- [The Simpsons Arcade Game PS3 Recomp](https://github.com/sp00nznet/simpsonsarcade-ps3) — 将 PS3／PSN 版《辛普森一家 街机版》重编译到 PC，支持原版街机流程、存档和手柄操作。
+- [flOw Recomp](https://github.com/sp00nznet/flow) — 将 PS3《flOw》的 PowerPC 代码翻译为 C，目前仍在排查游戏状态初始化，尚未验证完整玩法。
+- [Yakumo](https://github.com/TeamGDB/Yakumo) — 从 PS3 发行的《怪物猎人 携带版 3rd HD Ver.》中重编译其 PSP 游戏代码，以 C++ 和 PSP 系统接口实现桌面移植。
+- [tkdr-recomp](https://github.com/gasparegas/tkdr-recomp) — 将 PSP《铁拳：暗之复苏》重编译为原生程序，上游已验证快速对战、存读档和带声音的影片，尚未实现无线联机。
+- [Pataport](https://github.com/AlessioGiacobbe/pataport) — 基于 Nakagawa 将 PSP《啪嗒砰 3》移植到 Apple 芯片 Mac 和 Windows，作者已测试战斗任务，尚未验证完整战役。
+- [God of War PC Port](https://github.com/danielalves96/gow-pc-port) — 将 PS2 初代《战神》的 MIPS 游戏程序静态翻译为 C++，主要面向 Windows，Linux 支持仍属实验性。
+- [Burnout Dominator Reversed](https://github.com/literalynn/BurnoutDominatorReversed) — 将 PS2《火爆狂飙：统治者》重编译到 PC，作者已在 Windows 上验证从开场到通关。
+- [Shadow of the Colossus PC (PS2)](https://github.com/GenissonEmilio/ShadowOfTheColossusPC) — 面向 PS2 原版《旺达与巨像》的 PC 移植，作者按巨像记录验证进度，结局仍待测试。
+
 ### 其他平台重编译 Other Recompilations
 
-- [God of War PC Port](https://github.com/danielalves96/gow-pc-port) — 将 PS2 初代《战神》的 MIPS 游戏程序静态翻译为 C++，主要面向 Windows，Linux 支持仍属实验性。
+- [Daytona USA Arcade Recomp](https://github.com/alphanu1/daytona-arcade-recomp) — 将世嘉 Model 2 街机《Daytona USA》的 i960 主程序与 TGP 几何处理程序一并翻译为 C++。
+- [Luigi’s Mansion 2 Recompiled](https://github.com/Okxmir/luigis-mansion-2-recompiled) — 面向欧洲版 3DS《路易吉洋馆 2》的实验性移植，将 ARM 和 Thumb 代码编译为 Windows 和 Linux 原生程序。
 - [Zelda 64: Recompiled](https://github.com/Zelda64Recomp/Zelda64Recomp) — 通过 N64Recomp 将 N64《塞尔达传说：姆吉拉的假面》移植到 PC，使用 RT64 渲染并支持模组。
 - [slingshot-animals-recomp](https://github.com/Berny23/slingshot-animals-recomp) — 将旧版 Android《愤怒的小鸟》系列重编译到桌面平台，涵盖初代、四季、里约和太空等作品。
 - [Banjo: Recompiled](https://github.com/BanjoRecomp/BanjoRecomp) — 用 N64Recomp 将《班卓熊大冒险》移植到 Windows、Linux 和 macOS。
@@ -202,11 +238,14 @@ PS4 和 x86-64 PC 使用同一套 CPU 指令集。这些项目针对具体游戏
 - [WiiCompiled](https://github.com/patchzyy/Wiicompiled) — 将《马力欧卡丁车 Wii》静态重编译为 PC 程序，目前为测试版。
 - [The Wind Waker HD Recomp](https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp) — 将 Wii U《塞尔达传说：风之杖 HD》静态重编译到 Windows、Linux 和 macOS。
 - [Twin Snakes Recomp](https://github.com/gminustwo/mgs-snakes) — 将 GameCube《合金装备：孪蛇》静态重编译到 Windows、Linux 和 macOS。
-- [Burnout Dominator Reversed](https://github.com/literalynn/BurnoutDominatorReversed) — 将 PS2《火爆狂飙：统治者》重编译到 PC，作者已在 Windows 上验证从开场到通关。
-- [Shadow of the Colossus PC (PS2)](https://github.com/GenissonEmilio/ShadowOfTheColossusPC) — 面向 PS2 原版《旺达与巨像》的 PC 移植，作者按巨像记录验证进度，结局仍待测试。
 
 ## 源码还原与原生移植 Decompilation and Native Ports
 
+- [Severed Chains](https://github.com/Legend-of-Dragoon-Modding/Severed-Chains) — 将 PS1《龙骑士传说》的汇编逻辑还原为 Java 并提供模组接口，维护者报告游戏已可完整游玩。
+- [DW2-PC](https://github.com/Wyrelade/DW2-PC) — 基于 PS1《数码宝贝世界 2》还原的 C 源码构建 Windows 和 Linux 移植，目前为测试版。
+- [Digimon World 2003 Native Port](https://github.com/Feerdus95/dw3-native-port) — 从 PS1 欧洲版《数码宝贝世界 2003》的反编译源码构建 PC 移植，以 OpenGL 和 SDL 适配图形与输入。
+- [Azel](https://github.com/yaz0r/Azel) — 通过逆向工程将世嘉土星《飞龙战记》（Panzer Dragoon Saga）移植到 PC，目前开篇可部分游玩至 Arachnoth 战斗。
+- [OpenLara](https://github.com/XProger/OpenLara) — 重实现经典《古墓丽影》引擎，可用原版关卡数据在现代 PC 上运行。
 - [OpenGOAL](https://github.com/open-goal/jak-project) — 将 PS2《Jak and Daxter》系列的游戏逻辑还原为 GOAL 源码，再用自研编译器编译到 x86-64。
 - [REDRIVER2](https://github.com/OpenDriver2/REDRIVER2) — 通过逆向工程重实现初代 PlayStation《Driver 2》，使其能在 PC 上原生运行。
 
@@ -222,6 +261,12 @@ PS4 和 x86-64 PC 使用同一套 CPU 指令集。这些项目针对具体游戏
 
 ## 开发工具 Porting Tools
 
+- [PS1Recomp](https://github.com/PS1Recomp/ps1-recomp) — 将初代 PlayStation 的 MIPS R3000A 游戏代码静态翻译为 C++，各款游戏可分别配置函数识别和运行时。
+- [Nakagawa Recomp](https://github.com/Jstar269/Nakagawa-Recomp) — 把 PSP 游戏程序翻译为 C 并在 Windows 本机构建，当前为实验性预发行版，上游已验证一款零售游戏可玩。
+- [DreamcastRecompiled](https://github.com/Duw0ng/DreamcastRecompiled) — 将 Dreamcast 的 SH-4 指令路径编译为原生 C++，配合硬件运行时在 Windows 上运行，兼容性按游戏验证。
+- [dcrecomp](https://github.com/sp00nznet/dcrecomp) — 面向 Dreamcast 与 Naomi 街机的 SH-4 到 C 静态重编译框架，目前为 Alpha，《疯狂出租车》已完成链接。
+- [satrecomp](https://github.com/tmcleroy/satrecomp) — 为世嘉土星游戏的静态重编译提供工具和运行时，支持与 Ymir 模拟器逐项对照验证。
+- [ReXGlue SDK](https://github.com/rexglue/rexglue-sdk) — 将 Xbox 360 的 PowerPC 代码翻译为 C++ 并提供宿主运行时，供各游戏的 PC 移植共用。
 - [bloodborne-recomp](https://github.com/bloodborne-native/bloodborne-recomp) — 将 PS4《血源诅咒》的 x86-64 函数逐个转为 C，在玩家的 Mac 上编译为原生库，尚未覆盖的指令交由运行时转译。
 - [N64: Recompiled](https://github.com/N64Recomp/N64Recomp) — 将 N64 二进制程序静态翻译为 C 代码，供原生移植项目编译使用。
 - [xboxrecomp](https://github.com/sp00nznet/xboxrecomp) — 面向初代 Xbox 的静态重编译工具链，将 XBE 游戏程序转换为可在桌面系统编译的代码。
