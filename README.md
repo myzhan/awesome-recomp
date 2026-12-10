@@ -227,7 +227,6 @@ PS4 和 x86-64 PC 使用同一套 CPU 指令集。这些项目针对具体游戏
 - [Marathon Recompiled](https://github.com/sonicnext-dev/MarathonRecomp) — 将 Xbox 360《Sonic the Hedgehog》（2006）移植到 Windows、Linux 和 macOS。
 - [Lost Odyssey Recomp](https://github.com/freefrank/LostOdysseyRecomp) — 面向 Xbox 360《失落的奥德赛》的实验性原生 PC 移植。
 - [re:Blue](https://github.com/zolaware/reblue) — 将 Xbox 360 角色扮演游戏《蓝龙》的原始代码静态重编译为原生应用。
-- [COGBox](https://github.com/Shagg88/COGBox) — 将 Xbox 360《战争机器》前三部及《审判》整合到一套 PC 启动器中，上游列出了逐作验证的光盘和更新版本。
 - [EdgeOfTimeRecompiled](https://github.com/goliathret/EdgeOfTimeRecomp) — 将《蜘蛛侠：时间边缘》静态重编译到 Windows、macOS 和 Linux，并适配鼠标瞄准。
 - [Xerenge](https://github.com/shipa-2/Xerenge) — 重编译 Xbox 360《火爆狂飙：复仇》，上游已在欧美两个版本中验证比赛、撞车模式和回放。
 - [Army of Two Recompilation](https://github.com/OpenPortroid/ArmyOfTwoRecompilation) — 面向 Xbox 360 初代《战地双雄》的 PC 重编译项目。
