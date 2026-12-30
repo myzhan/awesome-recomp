@@ -177,7 +177,6 @@ PS4 和 x86-64 PC 使用同一套 CPU 指令集。这些项目针对具体游戏
 - [Kirby and the Forgotten Land Recompiled](https://github.com/scarxity/kirby-forgotten-land-recompiled) — 将 Switch《星之卡比 探索发现》重编译到 Windows，目前已用脚本验证开场及首关，其他关卡有逐关启动测试。
 - [NX](https://github.com/drakolordx7/nxrecomp) — 将 Switch《密特罗德 究极 复刻版》重编译到 Windows 和 Linux，同仓库的《塞尔达无双 灾厄启示录》已验证到首场战斗。
 - [MHGU Recomp](https://github.com/morerokk/MHGURecomp) — 将 Switch《怪物猎人 GU》的 32 位 ARM 代码翻译为 C，上游报告单人与多人模式均可玩。
-- [Astral Chain Recomp](https://github.com/captainj-sparrow/astral-chain-pc-recomp) — 将 Switch《异界锁链》移植到 Windows，上游报告已验证从标题画面到制作人员名单的流程。
 - [B2recomp](https://github.com/K0NL/B2recomp) — 将 Switch 版《猎天使魔女 2》的 AArch64 代码转为 C 并使用 Vulkan 绘图，目前已验证序章和开场战斗。
 - [Brothership Recomp](https://github.com/Coaltergeist/Brothership-Recomp) — 将《马力欧＆路易吉 RPG 兄弟齐航！》重编译到 Windows 和 Linux，以 Vulkan 实现原版图形接口。
 - [Let’s Go Recomp](https://github.com/raulzrrs/letsgo-recomp) — 将《精灵宝可梦 Let’s Go! 皮卡丘／伊布》移植到 Windows，作者尚未验证完整通关流程。
@@ -188,7 +187,6 @@ PS4 和 x86-64 PC 使用同一套 CPU 指令集。这些项目针对具体游戏
 ### Switch 2 重编译 Nintendo Switch 2 Recompilations
 
 - [SPR Recomp](https://github.com/Elie-0066/SPR-Recomp-Project) — 将 Switch 2《Splatoon Raiders》重编译到 PC，提供 Windows 和 Linux 构建，开发与测试针对特定游戏更新版本。
-- [XCDE NS2 Recomp](https://github.com/Duck912/xcde-ns2-recomp) — 将 Switch 2 版《异度神剑 终极版》静态重编译为 Windows 原生程序。
 - [Recompia](https://github.com/Dittobyte/Recompia) — 将 Switch 2《Pokémon Pokopia》重编译到 Windows、Linux 和 macOS，支持多人联机。
 - [FEFW Recomp](https://github.com/metrist38/fefw-recomp) — 将 Switch 2《Fire Emblem: Fortune’s Weave》翻译为 C++ 并用 Vulkan 在 Windows 上绘图。
 - [Project ReLink](https://github.com/pixl27/ProjectReLink) — 将 Switch 2 重制版《塞尔达传说：时之笛》在本机重编译为 Windows 程序，上游主要在 NVIDIA 显卡上测试。
@@ -227,7 +225,6 @@ PS4 和 x86-64 PC 使用同一套 CPU 指令集。这些项目针对具体游戏
 - [Marathon Recompiled](https://github.com/sonicnext-dev/MarathonRecomp) — 将 Xbox 360《Sonic the Hedgehog》（2006）移植到 Windows、Linux 和 macOS。
 - [Lost Odyssey Recomp](https://github.com/freefrank/LostOdysseyRecomp) — 面向 Xbox 360《失落的奥德赛》的实验性原生 PC 移植。
 - [re:Blue](https://github.com/zolaware/reblue) — 将 Xbox 360 角色扮演游戏《蓝龙》的原始代码静态重编译为原生应用。
-- [COGBox](https://github.com/Shagg88/COGBox) — 将 Xbox 360《战争机器》前三部及《审判》整合到一套 PC 启动器中，上游列出了逐作验证的光盘和更新版本。
 - [EdgeOfTimeRecompiled](https://github.com/goliathret/EdgeOfTimeRecomp) — 将《蜘蛛侠：时间边缘》静态重编译到 Windows、macOS 和 Linux，并适配鼠标瞄准。
 - [Xerenge](https://github.com/shipa-2/Xerenge) — 重编译 Xbox 360《火爆狂飙：复仇》，上游已在欧美两个版本中验证比赛、撞车模式和回放。
 - [Army of Two Recompilation](https://github.com/OpenPortroid/ArmyOfTwoRecompilation) — 面向 Xbox 360 初代《战地双雄》的 PC 重编译项目。
@@ -320,7 +317,6 @@ PS4 和 x86-64 PC 使用同一套 CPU 指令集。这些项目针对具体游戏
 - [RampageRE](https://github.com/jjmhalew/RampageRE) — 以 PS2《Rampage: Total Destruction》的重编译版验证原生重实现的行为，上游报告原生版已能从开场玩到结局。
 - [PaperBoat](https://github.com/HarbourMasters/PaperBoat) — 将 N64《纸片马力欧》移植到桌面平台，提供 DirectX、OpenGL 和 Metal 渲染选项。
 - [Severed Chains](https://github.com/Legend-of-Dragoon-Modding/Severed-Chains) — 将 PS1《龙骑士传说》的汇编逻辑还原为 Java 并提供模组接口，维护者报告游戏已可完整游玩。
-- [DW2-PC](https://github.com/Wyrelade/DW2-PC) — 基于 PS1《数码宝贝世界 2》还原的 C 源码构建 Windows 和 Linux 移植，目前为测试版。
 - [Digimon World 2003 Native Port](https://github.com/Feerdus95/dw3-native-port) — 从 PS1 欧洲版《数码宝贝世界 2003》的反编译源码构建 PC 移植，以 OpenGL 和 SDL 适配图形与输入。
 - [Azel](https://github.com/yaz0r/Azel) — 通过逆向工程将世嘉土星《飞龙战记》（Panzer Dragoon Saga）移植到 PC，目前开篇可部分游玩至 Arachnoth 战斗。
 - [OpenLara](https://github.com/XProger/OpenLara) — 重实现经典《古墓丽影》引擎，可用原版关卡数据在现代 PC 上运行。
