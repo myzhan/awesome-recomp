@@ -214,7 +214,6 @@ PS4 和 x86-64 PC 使用同一套 CPU 指令集。这些项目针对具体游戏
 
 - [Tenchu Z PC](https://github.com/8bitninja64/TenchuZ-PC) — 将 Xbox 360《天诛 千乱》重编译到 Windows 和 Linux，支持原版过场、音乐和潜行任务。
 - [Forgotten Sands Recomp](https://github.com/retrogameworld/ForgottenSandsRecomp) — 将 Xbox 360 版《波斯王子：遗忘之沙》静态重编译到 Windows，同时提供 Android 移植。
-- [Majistic Recomp](https://github.com/kelvynzucco/majistic-recomp) — 面向 Xbox 360《魔人与被遗弃的王国》的早期 Windows 移植，基础渲染与部分游戏流程已能运行。
 - [Enchanted Arms Recomp](https://github.com/IAndrewJJ/EnchantedArmsRecomp) — 将 FromSoftware 的 Xbox 360 角色扮演游戏《赋法战争》移植到 Windows，Linux 版目前为预览版。
 - [Need for Speed: Carbon CE Recomp](https://github.com/mkalkhoven-po/nfs-carbon-ce-recomp) — 将 Xbox 360《极品飞车：卡本峡谷》典藏版移植到 PC，目前为公开测试版，作者主要在 NVIDIA 显卡上验证。
 - [Proving Ground Recompiled](https://github.com/Newbie1337x/ProvingGroundRecomp) — 重编译 Xbox 360《Tony Hawk’s Proving Ground》，作者已在 Windows 上验证滑板操作和过场动画。
